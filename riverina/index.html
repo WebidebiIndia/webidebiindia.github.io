@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Riverina Coatings | Design preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#1e2a24;--brand2:#2f4a3b;--accent:#2fbf00;--ink:#1a201c;--bg:#ffffff;--soft:#f3f6f3;--line:rgba(0,0,0,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3,.logo{font-family:"Poppins",Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.note{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;color:var(--brand);text-decoration:none}
+.logo small{display:block;font:500 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#666}
+.mark{width:42px;height:42px;border-radius:10px;background:var(--brand);color:#fff;display:grid;place-items:center;flex:none}
+.mark svg{width:26px;height:26px}
+nav.links{display:flex;gap:22px;font-weight:500;font-size:15px}nav.links a{text-decoration:none;color:#333}nav.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.primary{background:var(--accent);color:#fff}.btn.ghost{border:2px solid currentColor}
+.hero{background:linear-gradient(135deg,var(--brand) 0%,var(--brand2) 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:72px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600;opacity:.85}
+.hero h1{font-size:clamp(34px,5vw,56px);margin:12px 0 16px}
+.hero p.lead{font-size:18px;opacity:.92;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:13px}
+.art{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:28px;aspect-ratio:1/1;display:grid;place-items:center}
+.art svg{width:100%;height:auto}
+section{padding:72px 0}section.alt{background:var(--soft)}
+.head{max-width:640px;margin-bottom:34px}.head h2{font-size:clamp(28px,3.6vw,40px);margin:8px 0 10px;color:var(--brand)}.head p{color:#555;margin:0}
+.kicker{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.08)}
+.card h3{font-size:20px;margin:12px 0 6px}.card p{margin:0;color:#555;font-size:15px}
+.ic{width:44px;height:44px;color:var(--accent)}.ic.sm{width:34px;height:34px;flex:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+ul.why{list-style:none;margin:0;padding:0;display:grid;gap:16px}ul.why li{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}ul.why b{display:block}ul.why span{color:#555;font-size:15px}
+.story{font-size:17px;color:#333}.story p{margin:0 0 14px}
+.quote{border-left:4px solid var(--accent);padding:6px 0 6px 18px;font-family:"Poppins",serif;font-size:22px;color:var(--brand);margin:20px 0}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+ol.steps li{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line)}ol.steps p{margin:6px 0 0;color:#555;font-size:15px}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;margin-bottom:10px}
+ul.areas{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}ul.areas li{background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:14px}
+table.hours{border-collapse:collapse;width:100%;margin-top:18px;background:#fff;border-radius:12px;overflow:hidden}table.hours td{padding:9px 14px;border-bottom:1px solid var(--line)}
+form{background:#fff;border-radius:20px;padding:26px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(0,0,0,.06)}
+form h3{font-size:24px;color:var(--brand);margin-bottom:6px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #ccd;border-radius:10px;font:inherit;background:#fbfbfd}
+textarea{min-height:96px}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ok{display:none;margin-top:12px;padding:12px;border-radius:10px;background:#e8f6ec;color:#185c2c;font-size:14px}
+.contact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}.contact-list li{display:flex;gap:12px;align-items:center}.contact-list a{font-weight:600;text-decoration:none;color:var(--brand)}
+footer{background:#16181d;color:#c9ccd3;padding:40px 0 90px;font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}footer b{color:#fff}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;padding:10px 12px;background:#fff;border-top:1px solid var(--line);z-index:30}
+.callbar a{flex:1;justify-content:center}
+@media(max-width:860px){nav.links,.nav .btn{display:none}.hero .wrap,.two{grid-template-columns:1fr}.art{max-width:380px;margin:0 auto}section{padding:52px 0}.callbar{display:flex}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="note">Free design preview prepared for Riverina Coatings by Webidebi. Not the official website. Illustrations mark where your own photos would go; all details to be confirmed with you.</div>
+<header><div class="wrap nav">
+  <a class="logo" href="#top"><span class="mark"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M44 6 58 20 34 44 20 30z"/><path d="M20 30c-8 2-10 8-10 16-2 4-4 6-6 8 10 0 22-2 24-14"/></svg></span><span>Riverina Coatings<small>Painting &amp; decorating · Wagga Wagga</small></span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary" href="tel:+61499281339">Call 0499 281 339</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">Paint · Render · Roofs</div>
+    <h1>Complete building transformations in the Riverina.</h1>
+    <p class="lead">A full range of residential and commercial painting and decorating for Wagga Wagga and the surrounding Riverina towns.</p>
+    <div class="cta"><a class="btn primary" href="#contact">Get a free quote</a><a class="btn ghost" href="tel:+61499281339">Call 0499 281 339</a></div>
+    <div class="badges"><span class="badge">Residential</span><span class="badge">Commercial</span><span class="badge">Roof restorations</span><span class="badge">Epoxy coatings</span></div>
+  </div>
+  <div class="art"><svg viewBox='0 0 320 320' fill='none'><path d='M40 160 160 70l120 90' stroke='#fff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/><path d='M70 140v130h180V140' fill='rgba(255,255,255,.12)' stroke='#fff' stroke-width='6'/><path d='M70 140h90v130H70z' fill='#2fbf00' opacity='.55'/><rect x='190' y='190' width='36' height='80' fill='#fff' opacity='.85'/><path d='M240 40l30 30-60 60-30-30z' fill='rgba(255,255,255,.2)' stroke='#fff' stroke-width='5' stroke-linejoin='round'/><path d='M180 100c-14 4-18 14-18 26' stroke='#fff' stroke-width='5' stroke-linecap='round'/><path d='M30 290h260' stroke='#fff' stroke-width='5' stroke-linecap='round'/></svg></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="head"><div class="kicker">What we do</div><h2>Residential and commercial painting</h2><p>From a single room to a full commercial fit-out.</p></div>
+  <div class="grid"><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 30 32 8l26 22"/><path d="M12 26v28h40V26"/><rect x="26" y="36" width="12" height="18"/></svg><h3>Exterior painting</h3><p>Weather-ready exterior house painting.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="8" width="38" height="16" rx="3"/><path d="M48 16h6v14H30v8"/><rect x="26" y="38" width="8" height="18" rx="2"/></svg><h3>Interior painting</h3><p>Interior house painting and decorating.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 30 32 8l28 22" /><path d="M12 24v30h40V24"/><path d="M26 54V38h12v16"/></svg><h3>Roof restorations</h3><p>Restore and protect your roof.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="3"/><circle cx="20" cy="22" r="2"/><circle cx="40" cy="18" r="2"/><circle cx="30" cy="34" r="2"/><circle cx="46" cy="40" r="2"/><circle cx="18" cy="46" r="2"/></svg><h3>Rendering &amp; texture coating</h3><p>Rendering, texture coatings and specialty finishes.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 50 24 14h16l16 36z"/><path d="M28 14l-8 36M36 14l8 36M14 36h36"/></svg><h3>Epoxy &amp; 2-pack coatings</h3><p>Industrial 2-pack epoxy for high-traffic areas, with diamond grinding prep.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M44 6 58 20 34 44 20 30z"/><path d="M20 30c-8 2-10 8-10 16-2 4-4 6-6 8 10 0 22-2 24-14"/></svg><h3>Timber staining</h3><p>Timber staining and chemical stripping.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6C22 22 14 30 14 40a18 18 0 0 0 36 0C50 30 42 22 32 6z"/></svg><h3>Pressure washing</h3><p>Prep and clean-up for a lasting finish.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 8a10 10 0 0 0-9 14L10 43l6 6 21-21a10 10 0 0 0 14-9l-6 6-6-2-2-6z"/></svg><h3>Commercial &amp; line marking</h3><p>Offices, shopfronts, apartments, hotels, plus safety line marking.</p></article></div>
+</div></section>
+
+<section class="alt" id="about"><div class="wrap two">
+  <div class="story"><div class="kicker">About us</div><h2 style="font-size:clamp(28px,3.6vw,40px);color:var(--brand);margin:8px 0 16px">Attention to detail, professional service</h2><p>Riverina Coatings offers a full range of residential house painting and decorating to Wagga Wagga and the surrounding Riverina towns.</p><p>For commercial clients we specialise in office buildings (interior and exterior), retail stores, shopfronts, apartment complexes and hotels. Cost, planning, preparation and deadlines are always taken into account, with safe and compliant paint selections.</p><div class="quote">&ldquo;Commitment to excellence on every job.&rdquo;</div></div>
+  <ul class="why"><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m32 6 8 17 18 2-13 12 4 18-17-9-17 9 4-18L6 25l18-2z"/></svg><div><b>Attention to detail</b><span>Consistent, careful work on every surface.</span></div></li><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M32 18v14l10 6"/></svg><div><b>Planned around you</b><span>Cost, planning and deadlines always considered.</span></div></li><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6 54 14v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path d="m22 31 7 7 13-14"/></svg><div><b>Safe &amp; compliant</b><span>Paint selections that meet commercial standards.</span></div></li><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="22" cy="18" r="7"/><circle cx="42" cy="18" r="7"/><path d="M8 54c0-12 6-20 14-20s14 8 14 20M28 54c0-12 6-20 14-20s14 8 14 20"/></svg><div><b>Local to the Riverina</b><span>Wagga Wagga and surrounding towns.</span></div></li></ul>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="head"><div class="kicker">How it works</div><h2>Simple from first call to finished job</h2></div>
+  <ol class="steps"><li><span class="num">1</span><b>Get in touch</b><p>Call Simon or send the form.</p></li><li><span class="num">2</span><b>Free quote</b><p>We inspect the job and plan it properly.</p></li><li><span class="num">3</span><b>Prep &amp; paint</b><p>Proper preparation, quality finish.</p></li><li><span class="num">4</span><b>Final check</b><p>We walk through it with you.</p></li></ol>
+</div></section>
+
+<section class="alt" id="contact"><div class="wrap two">
+  <div>
+    <div class="kicker">Service area</div><h2 style="font-size:clamp(28px,3.6vw,40px);color:var(--brand);margin:8px 0 14px">Wagga Wagga and the Riverina</h2>
+    <ul class="areas"><li>Wagga Wagga</li><li>Surrounding Riverina towns</li></ul>
+    <ul class="contact-list">
+      <li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58S12 38 12 24a20 20 0 0 1 40 0c0 14-20 34-20 34z"/><circle cx="32" cy="24" r="7"/></svg><span>Wagga Wagga &amp; the Riverina, NSW</span></li>
+      <li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M32 18v14l10 6"/></svg><a href="tel:+61499281339">0499 281 339</a></li>
+      <li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6 54 14v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path d="m22 31 7 7 13-14"/></svg><a href="mailto:simon@riverinacoatings.com.au">simon@riverinacoatings.com.au</a></li>
+    </ul>
+    
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+    <h3>Get a free quote</h3><p style="margin:0;color:#555;font-size:15px">Tell us about your project.</p>
+    <div class="row"><div><label>Name</label><input required placeholder="Your name"></div><div><label>Phone</label><input type="tel" required placeholder="Best number"></div></div>
+    <label>Email</label><input type="email" placeholder="you@example.com">
+    <label>What do you need?</label><select><option>Exterior painting</option><option>Interior painting</option><option>Roof restorations</option><option>Rendering &amp; texture coating</option><option>Epoxy &amp; 2-pack coatings</option><option>Timber staining</option><option>Pressure washing</option><option>Commercial &amp; line marking</option><option>Something else</option></select>
+    <label>Details</label><textarea placeholder="e.g. Exterior repaint and roof restoration on a 3-bedroom brick home"></textarea>
+    <button class="btn primary" style="margin-top:16px;width:100%;justify-content:center">Send request</button>
+    <div class="ok">Thanks! (Preview only: on the live site this would go straight to your inbox and phone.)</div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap"><div><b>Riverina Coatings</b><br>Wagga Wagga &amp; the Riverina, NSW<br>0499 281 339</div><div>© Riverina Coatings<br>Design preview by Webidebi</div></div></footer>
+<div class="callbar"><a class="btn primary" href="tel:+61499281339">Call now</a><a class="btn ghost" style="color:var(--brand)" href="#contact">Free quote</a></div>
+</body></html>
