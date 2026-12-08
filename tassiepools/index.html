@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tassie Pools and Spas | Design preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#0b3f6b;--brand2:#125a96;--accent:#0891b2;--ink:#0b1a2a;--bg:#ffffff;--soft:#eef6fb;--line:rgba(0,0,0,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3,.logo{font-family:"Montserrat",Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.note{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;color:var(--brand);text-decoration:none}
+.logo small{display:block;font:500 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#666}
+.mark{width:42px;height:42px;border-radius:10px;background:var(--brand);color:#fff;display:grid;place-items:center;flex:none}
+.mark svg{width:26px;height:26px}
+nav.links{display:flex;gap:22px;font-weight:500;font-size:15px}nav.links a{text-decoration:none;color:#333}nav.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.primary{background:var(--accent);color:#fff}.btn.ghost{border:2px solid currentColor}
+.hero{background:linear-gradient(135deg,var(--brand) 0%,var(--brand2) 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:72px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600;opacity:.85}
+.hero h1{font-size:clamp(34px,5vw,56px);margin:12px 0 16px}
+.hero p.lead{font-size:18px;opacity:.92;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:13px}
+.art{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:28px;aspect-ratio:1/1;display:grid;place-items:center}
+.art svg{width:100%;height:auto}
+section{padding:72px 0}section.alt{background:var(--soft)}
+.head{max-width:640px;margin-bottom:34px}.head h2{font-size:clamp(28px,3.6vw,40px);margin:8px 0 10px;color:var(--brand)}.head p{color:#555;margin:0}
+.kicker{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.08)}
+.card h3{font-size:20px;margin:12px 0 6px}.card p{margin:0;color:#555;font-size:15px}
+.ic{width:44px;height:44px;color:var(--accent)}.ic.sm{width:34px;height:34px;flex:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+ul.why{list-style:none;margin:0;padding:0;display:grid;gap:16px}ul.why li{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}ul.why b{display:block}ul.why span{color:#555;font-size:15px}
+.story{font-size:17px;color:#333}.story p{margin:0 0 14px}
+.quote{border-left:4px solid var(--accent);padding:6px 0 6px 18px;font-family:"Montserrat",serif;font-size:22px;color:var(--brand);margin:20px 0}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+ol.steps li{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line)}ol.steps p{margin:6px 0 0;color:#555;font-size:15px}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;margin-bottom:10px}
+ul.areas{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}ul.areas li{background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:14px}
+table.hours{border-collapse:collapse;width:100%;margin-top:18px;background:#fff;border-radius:12px;overflow:hidden}table.hours td{padding:9px 14px;border-bottom:1px solid var(--line)}
+form{background:#fff;border-radius:20px;padding:26px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(0,0,0,.06)}
+form h3{font-size:24px;color:var(--brand);margin-bottom:6px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #ccd;border-radius:10px;font:inherit;background:#fbfbfd}
+textarea{min-height:96px}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ok{display:none;margin-top:12px;padding:12px;border-radius:10px;background:#e8f6ec;color:#185c2c;font-size:14px}
+.contact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}.contact-list li{display:flex;gap:12px;align-items:center}.contact-list a{font-weight:600;text-decoration:none;color:var(--brand)}
+footer{background:#16181d;color:#c9ccd3;padding:40px 0 90px;font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}footer b{color:#fff}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;padding:10px 12px;background:#fff;border-top:1px solid var(--line);z-index:30}
+.callbar a{flex:1;justify-content:center}
+@media(max-width:860px){nav.links,.nav .btn{display:none}.hero .wrap,.two{grid-template-columns:1fr}.art{max-width:380px;margin:0 auto}section{padding:52px 0}.callbar{display:flex}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="note">Free design preview prepared for Tassie Pools and Spas by Webidebi. Not the official website. Illustrations mark where your own photos would go; all details to be confirmed with you.</div>
+<header><div class="wrap nav">
+  <a class="logo" href="#top"><span class="mark"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6C22 22 14 30 14 40a18 18 0 0 0 36 0C50 30 42 22 32 6z"/></svg></span><span>Tassie Pools<small>and Spas · Launceston TAS</small></span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary" href="tel:+61363341981">Call (03) 6334 1981</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">Designing pools and spas for over 29 years</div>
+    <h1>Pools and spas, locally designed and made in Launceston.</h1>
+    <p class="lead">Inground and above-ground pools, spas, swim spas, saunas and steam rooms, made in our Launceston factory for immediate delivery.</p>
+    <div class="cta"><a class="btn primary" href="#contact">Get a free quote</a><a class="btn ghost" href="tel:+61363341981">Call (03) 6334 1981</a></div>
+    <div class="badges"><span class="badge">29+ years</span><span class="badge">Made in Launceston</span><span class="badge">Inground &amp; above ground</span><span class="badge">Award-winning</span></div>
+  </div>
+  <div class="art"><svg viewBox='0 0 320 320' fill='none'><rect x='50' y='100' width='220' height='130' rx='18' stroke='#fff' stroke-width='6'/><path d='M70 150q22-14 45 0t45 0 45 0 45 0M70 190q22-14 45 0t45 0 45 0 45 0' stroke='#0891b2' stroke-width='6' stroke-linecap='round'/></svg></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="head"><div class="kicker">What we do</div><h2>Pools, spas and more</h2><p>Designed, manufactured, installed and maintained by our team.</p></div>
+  <div class="grid"><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6C22 22 14 30 14 40a18 18 0 0 0 36 0C50 30 42 22 32 6z"/></svg><h3>Inground pools</h3><p>Fibreglass pools made locally.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 30 32 8l26 22"/><path d="M12 26v28h40V26"/><rect x="26" y="36" width="12" height="18"/></svg><h3>Above-ground pools</h3><p>Quality pools for any backyard.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m32 6 8 17 18 2-13 12 4 18-17-9-17 9 4-18L6 25l18-2z"/></svg><h3>Spas &amp; swim spas</h3><p>Spa pools and swim spas.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58c-12 0-18-8-18-18 0-12 10-18 12-30 6 6 8 12 8 18 4-2 6-6 6-10 6 6 10 14 10 22 0 10-6 18-18 18z"/></svg><h3>Saunas &amp; steam rooms</h3><p>Indoor wellness rooms.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 8a10 10 0 0 0-9 14L10 43l6 6 21-21a10 10 0 0 0 14-9l-6 6-6-2-2-6z"/></svg><h3>Pool equipment</h3><p>Advice and equipment.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6 54 14v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path d="m22 31 7 7 13-14"/></svg><h3>Commercial pools</h3><p>Larger projects.</p></article></div>
+</div></section>
+
+<section class="alt" id="about"><div class="wrap two">
+  <div class="story"><div class="kicker">About us</div><h2 style="font-size:clamp(28px,3.6vw,40px);color:var(--brand);margin:8px 0 16px">Made locally, delivered quickly</h2><p>We&#x27;ve been designing, manufacturing, installing and maintaining swimming pools and spas for over 29 years.</p><p>We manufacture in our Launceston factory using high-quality vinyl ester resins and fibreglass, allowing immediate delivery.</p><div class="quote">&ldquo;The right advice from the team at Tassie Pools and Spas.&rdquo;</div></div>
+  <ul class="why"><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M32 18v14l10 6"/></svg><div><b>29+ years</b><span>Pool experience.</span></div></li><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 8a10 10 0 0 0-9 14L10 43l6 6 21-21a10 10 0 0 0 14-9l-6 6-6-2-2-6z"/></svg><div><b>Made locally</b><span>Launceston factory.</span></div></li><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m32 6 8 17 18 2-13 12 4 18-17-9-17 9 4-18L6 25l18-2z"/></svg><div><b>Award-winning</b><span>Industry awards.</span></div></li><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h34v26H4zM38 28h12l8 8v8H38z"/><circle cx="14" cy="48" r="5"/><circle cx="48" cy="48" r="5"/></svg><div><b>Quick delivery</b><span>No long shipping waits.</span></div></li></ul>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="head"><div class="kicker">How it works</div><h2>Simple from first call to finished job</h2></div>
+  <ol class="steps"><li><span class="num">1</span><b>Call or send the form</b><p>Phone (03) 6334 1981.</p></li><li><span class="num">2</span><b>Free quote</b><p>No obligation.</p></li><li><span class="num">3</span><b>The work</b><p>Done properly, on time.</p></li><li><span class="num">4</span><b>Done</b><p>Built to last.</p></li></ol>
+</div></section>
+
+<section class="alt" id="contact"><div class="wrap two">
+  <div>
+    <div class="kicker">Service area</div><h2 style="font-size:clamp(28px,3.6vw,40px);color:var(--brand);margin:8px 0 14px">Tasmania</h2>
+    <ul class="areas"><li>Launceston</li><li>Devonport</li><li>Hobart</li><li>Burnie</li><li>Ulverstone</li><li>Deloraine</li><li>Scottsdale</li><li>St Helens</li></ul>
+    <ul class="contact-list">
+      <li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58S12 38 12 24a20 20 0 0 1 40 0c0 14-20 34-20 34z"/><circle cx="32" cy="24" r="7"/></svg><span>Launceston, TAS</span></li>
+      <li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M32 18v14l10 6"/></svg><a href="tel:+61363341981">(03) 6334 1981</a></li>
+      <li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6 54 14v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path d="m22 31 7 7 13-14"/></svg><a href="mailto:sales@tassiepools.com.au">sales@tassiepools.com.au</a></li>
+    </ul>
+    
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+    <h3>Get a free quote</h3><p style="margin:0;color:#555;font-size:15px">Tell us what you&#x27;re after and we&#x27;ll get back to you.</p>
+    <div class="row"><div><label>Name</label><input required placeholder="Your name"></div><div><label>Phone</label><input type="tel" required placeholder="Best number"></div></div>
+    <label>Email</label><input type="email" placeholder="you@example.com">
+    <label>What do you need?</label><select><option>Inground pools</option><option>Above-ground pools</option><option>Spas &amp; swim spas</option><option>Saunas &amp; steam rooms</option><option>Pool equipment</option><option>Commercial pools</option><option>Something else</option></select>
+    <label>Details</label><textarea placeholder="e.g. 7 m inground fibreglass pool"></textarea>
+    <button class="btn primary" style="margin-top:16px;width:100%;justify-content:center">Send request</button>
+    <div class="ok">Thanks! (Preview only: on the live site this would go straight to your inbox and phone.)</div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap"><div><b>Tassie Pools and Spas</b><br>Launceston, TAS<br>(03) 6334 1981</div><div>© Tassie Pools and Spas<br>Design preview by Webidebi</div></div></footer>
+<div class="callbar"><a class="btn primary" href="tel:+61363341981">Call now</a><a class="btn ghost" style="color:var(--brand)" href="#contact">Free quote</a></div>
+</body></html>

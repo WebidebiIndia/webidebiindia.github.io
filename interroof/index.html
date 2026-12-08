@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Inter-Roof | Design preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#9a3412;--brand2:#c2410c;--accent:#1d4ed8;--ink:#1c1410;--bg:#ffffff;--soft:#fbf5f1;--line:rgba(0,0,0,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3,.logo{font-family:"Montserrat",Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.note{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;color:var(--brand);text-decoration:none}
+.logo small{display:block;font:500 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#666}
+.mark{width:42px;height:42px;border-radius:10px;background:var(--brand);color:#fff;display:grid;place-items:center;flex:none}
+.mark svg{width:26px;height:26px}
+nav.links{display:flex;gap:22px;font-weight:500;font-size:15px}nav.links a{text-decoration:none;color:#333}nav.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.primary{background:var(--accent);color:#fff}.btn.ghost{border:2px solid currentColor}
+.hero{background:linear-gradient(135deg,var(--brand) 0%,var(--brand2) 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:72px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600;opacity:.85}
+.hero h1{font-size:clamp(34px,5vw,56px);margin:12px 0 16px}
+.hero p.lead{font-size:18px;opacity:.92;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:13px}
+.art{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:28px;aspect-ratio:1/1;display:grid;place-items:center}
+.art svg{width:100%;height:auto}
+section{padding:72px 0}section.alt{background:var(--soft)}
+.head{max-width:640px;margin-bottom:34px}.head h2{font-size:clamp(28px,3.6vw,40px);margin:8px 0 10px;color:var(--brand)}.head p{color:#555;margin:0}
+.kicker{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.08)}
+.card h3{font-size:20px;margin:12px 0 6px}.card p{margin:0;color:#555;font-size:15px}
+.ic{width:44px;height:44px;color:var(--accent)}.ic.sm{width:34px;height:34px;flex:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+ul.why{list-style:none;margin:0;padding:0;display:grid;gap:16px}ul.why li{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}ul.why b{display:block}ul.why span{color:#555;font-size:15px}
+.story{font-size:17px;color:#333}.story p{margin:0 0 14px}
+.quote{border-left:4px solid var(--accent);padding:6px 0 6px 18px;font-family:"Montserrat",serif;font-size:22px;color:var(--brand);margin:20px 0}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+ol.steps li{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line)}ol.steps p{margin:6px 0 0;color:#555;font-size:15px}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;margin-bottom:10px}
+ul.areas{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}ul.areas li{background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:14px}
+table.hours{border-collapse:collapse;width:100%;margin-top:18px;background:#fff;border-radius:12px;overflow:hidden}table.hours td{padding:9px 14px;border-bottom:1px solid var(--line)}
+form{background:#fff;border-radius:20px;padding:26px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(0,0,0,.06)}
+form h3{font-size:24px;color:var(--brand);margin-bottom:6px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #ccd;border-radius:10px;font:inherit;background:#fbfbfd}
+textarea{min-height:96px}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ok{display:none;margin-top:12px;padding:12px;border-radius:10px;background:#e8f6ec;color:#185c2c;font-size:14px}
+.contact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}.contact-list li{display:flex;gap:12px;align-items:center}.contact-list a{font-weight:600;text-decoration:none;color:var(--brand)}
+footer{background:#16181d;color:#c9ccd3;padding:40px 0 90px;font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}footer b{color:#fff}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;padding:10px 12px;background:#fff;border-top:1px solid var(--line);z-index:30}
+.callbar a{flex:1;justify-content:center}
+@media(max-width:860px){nav.links,.nav .btn{display:none}.hero .wrap,.two{grid-template-columns:1fr}.art{max-width:380px;margin:0 auto}section{padding:52px 0}.callbar{display:flex}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="note">Free design preview prepared for Inter-Roof by Webidebi. Not the official website. Illustrations mark where your own photos would go; all details to be confirmed with you.</div>
+<header><div class="wrap nav">
+  <a class="logo" href="#top"><span class="mark"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 30 32 8l28 22" /><path d="M12 24v30h40V24"/><path d="M26 54V38h12v16"/></svg></span><span>Inter-Roof<small>Fascia · Gutter · Roofing · TAS</small></span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary" href="tel:+61363402222">Call (03) 6340 2222</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">Tasmanian owned and operated since 1997</div>
+    <h1>Roofing, fascia and gutters in northern Tasmania.</h1>
+    <p class="lead">Supply and fix, or just supply, for new homes, re-roofs and commercial buildings. Free quotes and a 12-month workmanship warranty.</p>
+    <div class="cta"><a class="btn primary" href="#contact">Get a free quote</a><a class="btn ghost" href="tel:+61363402222">Call (03) 6340 2222</a></div>
+    <div class="badges"><span class="badge">Since 1997</span><span class="badge">Licence 1094143</span><span class="badge">12-month warranty</span><span class="badge">Free quotes</span></div>
+  </div>
+  <div class="art"><svg viewBox='0 0 320 320' fill='none'><path d='M40 170L160 70l120 100' stroke='#fff' stroke-width='8' stroke-linejoin='round'/><path d='M80 140v110h160V140' stroke='#fff' stroke-width='6'/><path d='M70 180h180M75 210h170' stroke='#1d4ed8' stroke-width='6' stroke-linecap='round'/></svg></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="head"><div class="kicker">What we do</div><h2>What we do</h2><p>Licensed, insured and only accredited roof plumbers.</p></div>
+  <div class="grid"><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 30 32 8l26 22"/><path d="M12 26v28h40V26"/><rect x="26" y="36" width="12" height="18"/></svg><h3>New homes</h3><p>Roofing for new builds.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 30 32 8l28 22" /><path d="M12 24v30h40V24"/><path d="M26 54V38h12v16"/></svg><h3>Re-roofing</h3><p>Replace an existing roof.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16h52v8H6z"/><path d="M48 24v30"/><path d="M44 54h8"/></svg><h3>Fascia &amp; gutter</h3><p>Including PVC and metal downpipes.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6 54 14v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path d="m22 31 7 7 13-14"/></svg><h3>Gutter guard</h3><p>Keep the birds and leaves out.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 8a10 10 0 0 0-9 14L10 43l6 6 21-21a10 10 0 0 0 14-9l-6 6-6-2-2-6z"/></svg><h3>Custom flashings</h3><p>Made to suit your roof.</p></article><article class="card"><svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="10" width="40" height="44" rx="2"/><path d="M32 10v44M12 32h40"/></svg><h3>Skylights &amp; vents</h3><p>Skylights, Spinaway vents and insulation.</p></article></div>
+</div></section>
+
+<section class="alt" id="about"><div class="wrap two">
+  <div class="story"><div class="kicker">About us</div><h2 style="font-size:clamp(28px,3.6vw,40px);color:var(--brand);margin:8px 0 16px">Quality is important to us</h2><p>Inter-Roof Pty Ltd has been proudly Tasmanian owned and operated since 1997, supplying and fixing Colorbond, Zincalume and Laserlite.</p><p>We are licensed (1094143), insured and use only accredited roof plumbers, with a 12-month workmanship warranty.</p><div class="quote">&ldquo;Supply and fix, or just supply.&rdquo;</div></div>
+  <ul class="why"><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M32 18v14l10 6"/></svg><div><b>Since 1997</b><span>Tasmanian owned.</span></div></li><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6 54 14v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path d="m22 31 7 7 13-14"/></svg><div><b>Licensed</b><span>Accredited roof plumbers.</span></div></li><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m32 6 8 17 18 2-13 12 4 18-17-9-17 9 4-18L6 25l18-2z"/></svg><div><b>Warranty</b><span>12 months on workmanship.</span></div></li><li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58S12 38 12 24a20 20 0 0 1 40 0c0 14-20 34-20 34z"/><circle cx="32" cy="24" r="7"/></svg><div><b>Local</b><span>Prospect, Launceston.</span></div></li></ul>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="head"><div class="kicker">How it works</div><h2>Simple from first call to finished job</h2></div>
+  <ol class="steps"><li><span class="num">1</span><b>Call or send the form</b><p>Phone (03) 6340 2222.</p></li><li><span class="num">2</span><b>Free quote</b><p>No obligation.</p></li><li><span class="num">3</span><b>The work</b><p>Done properly, on time.</p></li><li><span class="num">4</span><b>Done</b><p>Built to last.</p></li></ol>
+</div></section>
+
+<section class="alt" id="contact"><div class="wrap two">
+  <div>
+    <div class="kicker">Service area</div><h2 style="font-size:clamp(28px,3.6vw,40px);color:var(--brand);margin:8px 0 14px">Launceston and northern Tasmania</h2>
+    <ul class="areas"><li>Launceston</li><li>Prospect</li><li>Kings Meadows</li><li>Legana</li><li>Longford</li><li>Perth</li><li>Riverside</li><li>George Town</li></ul>
+    <ul class="contact-list">
+      <li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58S12 38 12 24a20 20 0 0 1 40 0c0 14-20 34-20 34z"/><circle cx="32" cy="24" r="7"/></svg><span>452 Westbury Road, Prospect TAS</span></li>
+      <li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M32 18v14l10 6"/></svg><a href="tel:+61363402222">(03) 6340 2222</a></li>
+      <li><svg class="ic sm" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 6 54 14v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path d="m22 31 7 7 13-14"/></svg><a href="mailto:admin@interroof.com.au">admin@interroof.com.au</a></li>
+    </ul>
+    
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+    <h3>Get a free quote</h3><p style="margin:0;color:#555;font-size:15px">Tell us about your roof and we&#x27;ll get back to you.</p>
+    <div class="row"><div><label>Name</label><input required placeholder="Your name"></div><div><label>Phone</label><input type="tel" required placeholder="Best number"></div></div>
+    <label>Email</label><input type="email" placeholder="you@example.com">
+    <label>What do you need?</label><select><option>New homes</option><option>Re-roofing</option><option>Fascia &amp; gutter</option><option>Gutter guard</option><option>Custom flashings</option><option>Skylights &amp; vents</option><option>Something else</option></select>
+    <label>Details</label><textarea placeholder="e.g. replace gutters and fascia on a brick home"></textarea>
+    <button class="btn primary" style="margin-top:16px;width:100%;justify-content:center">Send request</button>
+    <div class="ok">Thanks! (Preview only: on the live site this would go straight to your inbox and phone.)</div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap"><div><b>Inter-Roof</b><br>452 Westbury Road, Prospect TAS<br>(03) 6340 2222</div><div>© Inter-Roof<br>Design preview by Webidebi</div></div></footer>
+<div class="callbar"><a class="btn primary" href="tel:+61363402222">Call now</a><a class="btn ghost" style="color:var(--brand)" href="#contact">Free quote</a></div>
+</body></html>
