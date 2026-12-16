@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Owner view (DEMO) · Smile Care bookings</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css"><style>
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #e3e8eb;padding:8px;text-align:left}th{background:var(--teal2)}
+.sum{display:flex;gap:16px;flex-wrap:wrap}.sum .card{min-width:160px}.sum .card b{font-size:28px;color:var(--teal)}</style></head>
+<body><div class="demo-bar">DEMO owner view. In the live version this is the clinic's own Google Sheet + a daily WhatsApp summary.</div>
+<section class="wrap"><h2>📋 Smile Care: bookings and leads</h2>
+<div class="sum"><div class="card"><b id="nb">0</b>Bookings</div><div class="card"><b id="nl">0</b>Leads</div><div class="card"><b id="nh">0</b>Handover to team</div></div>
+<h3>Appointments</h3><table id="tb"><tr><th>Date</th><th>Time</th><th>Name</th><th>Phone</th><th>Source</th></tr></table>
+<h3>All leads</h3><table id="tl"><tr><th>When</th><th>Name</th><th>Phone</th><th>Need</th><th>Type</th></tr></table>
+<p><button class="btn" id="clr">Clear demo data</button> <a href="index.html">Back to clinic site</a></p></section>
+<script>
+const B=JSON.parse(localStorage.getItem("waa_bookings")||"[]"),L=JSON.parse(localStorage.getItem("waa_leads")||"[]");
+const e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+B.sort((a,b)=>(a.date+a.slot).localeCompare(b.date+b.slot)).forEach(b=>tb.insertAdjacentHTML("beforeend",`<tr><td>${e(b.date)}</td><td>${e(b.slot)}</td><td>${e(b.name)}</td><td>${e(b.phone)}</td><td>${e(b.source)}</td></tr>`));
+L.slice().reverse().forEach(l=>tl.insertAdjacentHTML("beforeend",`<tr><td>${new Date(l.time).toLocaleString("en-IN")}</td><td>${e(l.name)}</td><td>${e(l.phone)}</td><td>${e(l.need)}</td><td>${e(l.type)}</td></tr>`));
+nb.textContent=B.length;nl.textContent=L.length;nh.textContent=L.filter(l=>l.type==="handover").length;
+clr.onclick=()=>{localStorage.removeItem("waa_bookings");localStorage.removeItem("waa_leads");location.reload()};
+</script></body></html>
